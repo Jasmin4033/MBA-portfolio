@@ -1,0 +1,29 @@
+---
+title: "Skills"
+---
+
+# Skills
+
+## Data Analysis
+
+<div class="skill-bar">
+<div class="skill-fill" style="width:80%"></div>
+</div>
+
+## Microsoft Excel
+
+<div class="skill-bar">
+<div class="skill-fill" style="width:85%"></div>
+</div>
+
+## Business Analytics
+
+<div class="skill-bar">
+<div class="skill-fill" style="width:75%"></div>
+</div>
+
+## Project Management
+
+<div class="skill-bar">
+<div class="skill-fill" style="width:70%"></div>
+</div>

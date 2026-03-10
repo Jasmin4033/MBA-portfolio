@@ -1,0 +1,51 @@
+---
+title: "Home"
+---
+
+# Welcome to My MBA Portfolio
+
+![Jasmin Tamang](profile.jpg)
+
+# Jasmin Tamang
+
+MBA Student | Business Analytics  
+Passionate about data analysis, project management, and business strategy.
+
+Hello, My name is Jasmin Tamang, and I am currently pursuing an MBA with a focus on business analytics and project management. This portfolio website highlights my academic work, technical skills, and professional interests.
+
+
+🎓 MBA student passionate about Business analytics, Data-driven decision making, and Project management.
+
+# About Me
+
+I am passionate about using data and technology to solve business problems. During my MBA program, I have completed several projects involving data analysis, project management strategies, and business case studies.
+
+My academic journey has helped me develop strong analytical, communication, and problem-solving skills that can support organizations in making better data-driven decisions.
+
+## Career Goals
+
+My long-term goal is to work in the field of business analytics or project management, where I can apply analytical tools and strategic thinking to improve organizational performance and efficiency.
+
+## Portfolio Overview
+
+This website includes the following sections:
+
+- **Resume** – My academic and professional background  
+- **Projects** – Selected MBA coursework and case studies  
+- **Skills** – Technical and professional competencies  
+- **Contact** – Professional networking information  
+
+---
+## Connect With Me
+
+- 🔗 [LinkedIn](https://www.linkedin.com/in/jasmin-tamang-103b58243)
+
+- 📧 Email: jasmin.tamang001@gmail.com
+
+
+## Highlights
+
+- MBA student with strong interest in business analytics
+- Experience working with data analysis and Excel
+- Knowledge of project management techniques
+- Passion for data-driven decision making

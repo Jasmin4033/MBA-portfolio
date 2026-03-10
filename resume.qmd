@@ -1,0 +1,37 @@
+---
+title: "Resume"
+---
+
+# Resume
+
+## Education
+
+**Master of Business Administration (MBA)**  
+Focus: Business Analytics and Management  
+(Current Student)
+
+## Relevant Coursework
+
+- Business Analytics
+- Project Management
+- Data Analysis
+- Strategic Management
+- Business Communication
+
+## Work Experience
+
+**Customer Service Associate**
+
+- Assisted customers and maintained high service standards
+- Managed transactions and ensured accurate processing
+- Developed strong communication and problem-solving skills
+
+## Key Achievements
+
+- Completed data analysis projects using Excel and pivot tables
+- Participated in case study discussions on project management strategies
+- Developed analytical reports for business decision-making
+
+## Download Resume
+
+[Download Resume](resume.pdf)

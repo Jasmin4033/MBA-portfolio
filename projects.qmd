@@ -1,0 +1,29 @@
+---
+title: "Projects"
+---
+
+# MBA Projects
+
+::: {.project-card}
+
+## Chocolate Sales Data Analysis
+
+Analyzed over 500 chocolate sales transactions using Excel pivot tables to identify revenue patterns, product performance, and sales channel trends.
+
+:::
+
+::: {.project-card}
+
+## Project Management Case Study
+
+Studied project scheduling techniques such as crashing and resource smoothing to evaluate trade-offs between cost, time, and quality.
+
+:::
+
+::: {.project-card}
+
+## Large Language Model Evaluation
+
+Compared several LLMs including GPT, Claude, Gemini, and Llama for reasoning ability, ethical considerations, and business applications.
+
+:::

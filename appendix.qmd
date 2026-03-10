@@ -1,0 +1,41 @@
+---
+title: "Appendix"
+---
+
+# Appendix: LLM Generated Content and Revisions
+
+## A. LLM Website Plan
+
+To build my portfolio website, I used a large language model to brainstorm the structure of a professional MBA portfolio. The model suggested creating a multi-page website with the following sections:
+
+1. Home / About Page  
+2. Resume or CV  
+3. Projects or Case Studies  
+4. Skills and Certifications  
+5. Contact Page  
+
+This structure helped organize the information and provided a clear layout for presenting my academic and professional background.
+
+---
+
+## B. Example of LLM Draft Content
+
+The LLM suggested including project descriptions that explain the purpose of the project, the tools used, and the key findings. For example, the model recommended writing short summaries for each project and highlighting important skills developed during the project.
+
+It also suggested including sections that describe technical skills, professional interests, and career goals to make the portfolio more complete and informative.
+
+---
+
+## C. Revisions and Personalization
+
+After generating the initial drafts, I edited and personalized the content to ensure the portfolio accurately represents my academic work and experience.
+
+The following changes were made:
+
+- Added my chocolate sales data analysis project, which involved analyzing sales data using Excel pivot tables.
+- Included a project management case study discussing project crashing and resource smoothing.
+- Added a large language model evaluation project comparing AI tools such as GPT, Claude, Gemini, and Llama.
+- Updated the descriptions to reflect my actual MBA coursework and learning experience.
+- Customized the homepage introduction to describe my career goals in business analytics and project management.
+
+These revisions ensured that the portfolio content remained authentic and accurately represented my academic achievements.
